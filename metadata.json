@@ -1,0 +1,6 @@
+{
+  "name": "Eisenkrone",
+  "description": "Medieval European 1412 tactical RTS between Markgrafschaft Nordmark and Herzogtum Schwarzwald, where Day and Night reshape vision, ambushes, and feudal levies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
